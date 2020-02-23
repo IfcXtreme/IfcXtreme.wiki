@@ -13,3 +13,20 @@ Structure:
 4. State Equations
 5. Output Equation
 
+Geometry and Topology:
+1. Explicit representations --> Translate the shape of an object (e.g., a triangle mesh) --> Modelling 3D objects
+2. Implicit representations --> Indirectly encode the shape using a set of features (histograms, normal, curvature, etc.) --> 3D object recognition and classification
+
+Geometry Paradigm:
+1. Boundary Representation (B-rep) --> Geometry (surfaces, curves, points), Topology (faces, edges, vertices, ...)
+2. Computed/Constructive Structure Geometry (CSG) --> Procedural modeling
+3. Sweeping
+4. n-ary (FRep)
+5. NURBS
+
+Formalized Knowledge and Expert Systems:
+1. Knowledge Extraction (KE)
+2. Knowledge Integration (KI)
+3. Knowledge Representation (KR)
+
+ 
