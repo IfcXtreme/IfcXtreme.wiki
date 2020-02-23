@@ -1,5 +1,6 @@
 Attribute types:
-1. Explicit (Master Data) --> H, D, W
+1.A. Explicit (Master Data) --> H, D, W
+1.B. Implicit (?)
 2. Derived (Derived Data, Derived Rule, ...) --> V = f (H, D, W) = H * D * W
 3. Inverse (Connectors)
 
