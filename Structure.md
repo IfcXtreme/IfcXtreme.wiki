@@ -6,5 +6,10 @@ Attribute types:
 IFC file instances:
 #index = concept (item1, item2, ..., item10)
 
-
+Structure:
+1. Inputs
+2. Outputs
+3. State Variables
+4. State Equations
+5. Output Equation
 
