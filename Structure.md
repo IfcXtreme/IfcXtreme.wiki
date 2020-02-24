@@ -17,6 +17,7 @@ Structure:
 Geometry and Topology:
 1. Explicit representations --> Translate the shape of an object (e.g., a triangle mesh) --> Modelling 3D objects
 2. Implicit representations --> Indirectly encode the shape using a set of features (histograms, normal, curvature, etc.) --> 3D object recognition and classification
+3. Parametric representations
 
 Geometry Paradigm:
 1. Boundary Representation (B-rep) --> Geometry (surfaces, curves, points), Topology (faces, edges, vertices, ...)
