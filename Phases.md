@@ -8,3 +8,4 @@
 7. Handover and Close Out
 8. In Use (Operation and Sustainment)
 9. Renovation
+10. Demolition
