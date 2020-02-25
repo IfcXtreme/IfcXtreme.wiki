@@ -5,7 +5,7 @@
 4. Developed Design
 5. Final Design and Fabrication
 6. Construction (System Assembly, Integration, Test, Launch, ...)
-7. Handover and Close Out
-8. In Use (Operation and Sustainment)
-9. Renovation
-10. Demolition
+7. Operations and Sustainment
+8. Handover and Close Out
+9. In Use (Operation and Sustainment, and Renovation)
+10. Disposal
