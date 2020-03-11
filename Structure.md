@@ -32,3 +32,9 @@ Formalized Knowledge and Expert Systems:
 3. Knowledge Representation (KR)
  
 “A particle system is a collection of many many minute particles that together represent a fuzzy object. Over a period of time, particles are generated into a system, move and change from within the system, and die from the system." - William Reeves
+
+Architecture:
+- Data
+- Actions
+- Logic
+- Interface
