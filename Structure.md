@@ -19,12 +19,7 @@ Geometry and Topology:
 2. Implicit representations --> Indirectly encode the shape using a set of features (histograms, normal, curvature, etc.) --> 3D object recognition and classification
 3. Parametric representations
 
-Geometry Paradigm:
-1. Boundary Representation (B-rep) --> Geometry (surfaces, curves, points), Topology (faces, edges, vertices, ...)
-2. Computed/Constructive Structure Geometry (CSG) --> Procedural modeling
-3. Sweeping
-4. n-ary (FRep)
-5. NURBS
+Geometry Paradigms
 
 Formalized Knowledge and Expert Systems:
 1. Knowledge Extraction (KE)
