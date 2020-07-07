@@ -1,6 +1,6 @@
 1. Explicit/Constant (Master Data) --> H, D, W
 2. Implicit/Variable
-3. Derived/Formula/Composition (Derived Data, Derived Rule, ...) --> V = f (H, D, W) = H * D * W
+3. Derived/Equation/Formula/Composition (Derived Data, Derived Rule, ...) --> V = f (H, D, W) = H * D * W
 4. Inverse (Connectors)
 
 IFC file instances:
