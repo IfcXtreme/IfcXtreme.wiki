@@ -1,4 +1,4 @@
-1. Explicit/Constant (Master Data) --> H, D, W
+1. Explicit/Constant --> H, D, W
 2. Implicit/Variable
 3. Derived/Equation/Formula/Composition (Derived Data, Derived Rule, ...) --> V = f (H, D, W) = H * D * W
 4. Inverse (Connectors)
