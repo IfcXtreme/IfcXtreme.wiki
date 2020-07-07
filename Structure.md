@@ -1,7 +1,9 @@
-1. Explicit/Constant --> H, D, W
-2. Implicit/Variable
-3. Derived/Equation/Formula/Composition (Derived Data, Derived Rule, ...) --> V = f (H, D, W) = H * D * W
+1. Explicit/Constant --> a, b, c
+2. Implicit/Variable --> H, D, W
+3. Equation/Formula/Composition  --> V = f (H, D, W) = H * D * W
 4. Inverse (Connectors)
+5. Derived (Derived Data, Derived Rule, ...)
+
 
 IFC file instances:
 #index = concept (item1, item2, ..., item10)
