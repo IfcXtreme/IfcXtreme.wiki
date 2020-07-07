@@ -1,8 +1,7 @@
-Attribute types:
-1. Explicit (Master Data) --> H, D, W
-1. Implicit (?)
-2. Derived (Derived Data, Derived Rule, ...) --> V = f (H, D, W) = H * D * W
-3. Inverse (Connectors)
+1. Explicit/Constant (Master Data) --> H, D, W
+2. Implicit/Variable
+3. Derived/Formula/Composition (Derived Data, Derived Rule, ...) --> V = f (H, D, W) = H * D * W
+4. Inverse (Connectors)
 
 IFC file instances:
 #index = concept (item1, item2, ..., item10)
